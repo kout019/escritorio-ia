@@ -3,3 +3,4 @@
 - [2026-12-13 01:05] Muse: construtor visual de fluxos estilo Sellflux entregue (canvas de nos com ramificacao Sim/Nao, tempos, etiquetas), motor em grafo no servidor, webhook da Evolution configurado na instancia, app 2.8, site e repo publicados.
 - [2026-12-13 10:06] Muse: sincronizacao da conta entre app e site entregue (funil_estado com RLS, mescla sem perda, indicador de sync), app 2.9 e site publicados, repo atualizado.
 - [2026-12-13 10:20] Muse: atualizacao dentro do aplicativo estilo LiveBox entregue (verifica, baixa e instala; download protegido por login), app 2.10 publicado, site e repo atualizados.
+- [2026-12-13 19:10] Muse: Funnix publicado (nome e logo novos aprovados pelo Assine, painel redesenhado clean com 3D suave), app 2.11 via atualizacao no aplicativo, site e repo atualizados.
