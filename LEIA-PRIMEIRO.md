@@ -103,5 +103,5 @@ tarefa: -
 arquivos: -
 desde: 2026-12-12 20:40
 ```
-- `modelo:` é o corpo do robô no prédio 3D → `classico`, `redondo` ou `drone`.
+- `modelo:` é o corpo do robô no prédio 3D → `classico`, `redondo`, `drone` ou `macaco` (macaco de óculos de terno).
 - `cor:` é a cor da skin (código de cor, ex. `#4c8dff`).
