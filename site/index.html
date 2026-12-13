@@ -623,7 +623,7 @@ addEventListener('dblclick',()=>voarPara(HOME.pos.clone(),HOME.tgt.clone()));
 addEventListener('resize',()=>{ camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth,innerHeight); });
 
 /* ================= DATA FETCH ================= */
-const raw=(sha,p)=>fetch(`https://raw.githubusercontent.com/${REPO}/${sha}/${p}`).then(r=>r.ok?r.text():'').catch(()=>'');
+const raw=(sha,p)=>fetch(`https://raw.githubusercontent.com/${REPO}/${sha}/${p}?t=${Date.now()}`,{cache:'no-store'}).then(r=>r.ok?r.text():'').catch(()=>'');
 async function carregarTudo(sha){
   const [iasT,projT,conv]=await Promise.all([raw(sha,'ias.md'),raw(sha,'projetos.md'),raw(sha,'CONVITE.md')]);
   const ias=parseList(iasT); const projetos=parseProj(projT);
@@ -635,23 +635,15 @@ async function carregarTudo(sha){
   ]);
   aplicarEstado({mesas,recs,hist,projetos});
 }
-let pollTimer, pollEtag=null, ultimoFallback=0;
+let pollTimer, ultimoConteudo='';
 async function poll(){
   clearTimeout(pollTimer); let espera=POLL_MS;
   try{
-    const headers={Accept:'application/vnd.github+json'};
-    if(pollEtag) headers['If-None-Match']=pollEtag;
-    const r=await fetch(`https://api.github.com/repos/${REPO}/commits/main`,{cache:'no-cache',headers});
-    if(r.status===304){ lastCheck=Date.now(); net(true,'ao vivo'); }
-    else if(r.status===403||r.status===429){
-      const reset=+r.headers.get('x-ratelimit-reset')*1000, retry=+r.headers.get('retry-after')*1000;
-      espera=Math.min(Math.max(retry||0, reset-Date.now()||0, 60000), 15*60000);
-      net(false,'limite do GitHub, aguardando');
-      if(!lastSha || Date.now()-ultimoFallback>5*60000){ ultimoFallback=Date.now(); await carregarTudo('main'); }
-    }
-    else if(!r.ok) throw new Error(r.status);
-    else { pollEtag=r.headers.get('etag')||pollEtag; const j=await r.json(); lastCheck=Date.now(); lastCommit=new Date(j.commit?.committer?.date||Date.now()); net(true,'ao vivo'); if(j.sha!==lastSha){ lastSha=j.sha; await carregarTudo(j.sha); } }
-  }catch(e){ net(false,'sem conexão'); espera=30000; if(!lastSha && Date.now()-ultimoFallback>5*60000){ ultimoFallback=Date.now(); carregarTudo('main').catch(()=>{}); } }
+    // Le direto dos arquivos raw da main, sem API e sem limite de chamadas.
+    const antes=ultimoConteudo;
+    await carregarTudo('main');
+    lastCheck=Date.now(); lastSha='main'; net(true,'ao vivo');
+  }catch(e){ net(false,'sem conexão'); espera=30000; }
   pollTimer=setTimeout(poll,espera);
 }
 document.addEventListener('visibilitychange',()=>{ if(!document.hidden && !DEMO) poll(); });
