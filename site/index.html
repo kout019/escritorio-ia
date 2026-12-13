@@ -419,7 +419,7 @@ function criarRobo(ia,idx){
   const tag=document.createElement('div'); tag.className='tag'; tag.innerHTML=`<div class="warn"></div><div class="nm" style="background:${ia.cor}"><i></i><span></span><em class="mail"></em></div><div class="st"></div>`; $('#labels').appendChild(tag);
   const bal=document.createElement('div'); bal.className='bal'; $('#labels').appendChild(bal);
   tag.querySelector('.mail').className='mail';
-  const r={id:ia.id,ia,root,bodyP,parts,skin,skin2,faceMat,ft,lightMat,mug,ring,shadow,tag,bal,
+  const r={id:ia.id,ia,modelo,root,bodyP,parts,skin,skin2,faceMat,ft,lightMat,mug,ring,shadow,tag,bal,
     pos:new THREE.Vector3(), ry:0, path:[], estado:'chegando', sentado:false, sit:0, t:Math.random()*10, blink:0, face:'', balT:0, desk:null, spawn:0, conflito:null, idx};
   // spawn at elevator (left wall)
   r.pos.set(-11,0,6.5); r.ry=Math.PI/2; root.position.copy(r.pos); root.scale.setScalar(.001);
@@ -487,6 +487,13 @@ function aplicarEstado(novo){
   // robots sync
   novo.mesas.forEach((m,i)=>{
     let r=robots.get(m.id);
+    const modeloNovo=(m.modelo||'classico').toLowerCase();
+    if(r && r.modelo!==modeloNovo){
+      const posAnt=r.pos.clone(), ryAnt=r.ry;
+      scene.remove(r.root,r.ring,r.shadow,r.mug); r.tag.remove(); r.bal.remove(); robots.delete(m.id);
+      r=criarRobo(m,i);
+      r.pos.copy(posAnt); r.ry=ryAnt; r.root.position.copy(posAnt); r.root.scale.setScalar(1); r.spawn=1; r.novo=false;
+    }
     if(!r){ r=criarRobo(m,i); if(!primeiraCarga) toast(`🤖 <b>${esc(m.nome)}</b> entrou no escritório!`); }
     const ant=prev.get(m.id);
     r.ia=m; r.idx=i; r.desk=desks[i%desks.length];
