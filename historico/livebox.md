@@ -9,3 +9,4 @@
 - [2026-12-15 20:32] Muse: Armazém do Papai Noel v0.4 piloto qualidade profissional pronto p/ teste 1.17.126 (texturas PBR CC0, prateleira atlas, combo x5, marcos, música, presets, HUD ajustável; contador exato 1=1, medido sem erro). Arquivos: src/jogos/armazem-natal/index.html, jogo.json, docs/HISTORICO.md
 - [2026-12-15 21:05] Muse: Armazem Papai Noel v0.5 remake (5 ferramentas+roleta, mao visivel, HUD so numero, sem combo) pushado livebox 08e79a4b; aguardando pai publicar teste 1.17.127.
 - 2026-12-15 21:55 Muse: Armazem v0.6 modelos GLB Blender + coleta superficie, push livebox 56925f0a, aguardando publicar teste 1.17.132.
+- [2026-12-16 05:05] Muse: remake Armazém do Papai Noel v1.0 pushado na main do livebox (commit a3773ad4); publicar teste 1.17.133.
