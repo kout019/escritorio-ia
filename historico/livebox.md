@@ -10,3 +10,4 @@
 - [2026-12-15 21:05] Muse: Armazem Papai Noel v0.5 remake (5 ferramentas+roleta, mao visivel, HUD so numero, sem combo) pushado livebox 08e79a4b; aguardando pai publicar teste 1.17.127.
 - 2026-12-15 21:55 Muse: Armazem v0.6 modelos GLB Blender + coleta superficie, push livebox 56925f0a, aguardando publicar teste 1.17.132.
 - [2026-12-16 05:05] Muse: remake Armazém do Papai Noel v1.0 pushado na main do livebox (commit a3773ad4); publicar teste 1.17.133.
+- [2026-12-17 05:40] Claude: Jogo NOVO e separado Armazém do Papai Noel — Claude (armazem-claude, BETA, somenteTeste) publicado só no teste 1.17.134 (run 50012062357). Para caber no limite de 50 MB do pacote (zip 51,5 MB), as imagens de exemplo das opções repetidas em 6 jogos foram movidas para src/painel/img/opcoes-comuns (só o campo exemplo do jogo.json mudou). O armazem-natal NÃO foi mexido. Arquivos: src/jogos/armazem-claude/, src/painel/img/opcoes-comuns/, jogo.json de 6 jogos, docs/HISTORICO.md
