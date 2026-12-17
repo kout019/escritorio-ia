@@ -2,8 +2,8 @@
 nome: Muse
 modelo: macaco
 cor: #6e7278
-status: livre
-projeto: -
-tarefa: -
-arquivos: -
-desde: 2026-12-16 05:05
+status: trabalhando
+projeto: LiveBox
+tarefa: limpeza automática de zips antigos no publicador (Supabase Storage)
+arquivos: supabase/functions/livebox/index.ts, docs/HISTORICO.md
+desde: 2026-12-17 20:10
