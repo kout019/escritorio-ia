@@ -21,3 +21,4 @@
 
 - [2026-12-20 11:47] Muse: niveis negativos simplificado (cartao 1 linha + exemplo, jogo so "NIVEL -X") + 6 barras novas geradas em codigo; commit 8396bbf3 na main, dispatch 1.17.145 teste pendente com o chefe/maskeko.
 - [2026-12-20 12:08] Muse: Overlays padronizados pra fonte 800x600 do LIVE Studio (palco preenche a largura, altura real; placar alto cabe sem cortar) — commit eb13cee3, 1.17.146 teste aguardando dispatch. Geral 1.17.130 intacto.
+- [2026-12-20 16:55] Claude: Remaster de 5 jogos (Aspire a Lava 2.0, Beba o Oceano 2.0, Caça Águas-Vivas 2.0, Desparafusando 3.0, Martelada 3.0) publicado junto só no teste 1.17.147 (run 50652919927, zip 47.709.995 bytes; geral continua 1.17.130). Biblioteca nova src/lib/proc3d.js. Arquivos: src/jogos/{aspire-lava,beba-o-oceano,caca-aguas-vivas,desparafusando,martelada}, src/lib/proc3d.js, ferramentas/opcoes_padrao.py, docs/HISTORICO.md
