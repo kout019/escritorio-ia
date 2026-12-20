@@ -18,3 +18,5 @@
 - [2026-12-20 04:25] Claude: Limpa o Mercado 2.0 (loja 110x56 m em 3D com ~45 mil produtos, sujeira em camadas com várias passadas, 3 opções novas) pronto no ramo mercado-v2 do livebox, NÃO publicado (aguardando ordem do dono). Arquivos: src/jogos/limpa-mercado/ (index.html, jogo.json, js/loja.js, img/opcoes/)
 - [2026-12-20 14:15] Claude: Limpa o Mercado 2.0 publicado só no teste 1.17.143 (run 50635853405, zip 51.230.602 bytes, versao-teste.json atualizado); geral continua 1.17.130. Arquivos: src/jogos/limpa-mercado/, docs/HISTORICO.md
 - [2026-12-20 14:30] Claude: Limpa o Mercado 1.17.144 no teste (LOD sem textura, limite de FPS, robô gigante no hortifruti, logo LiveBox nas placas, caminhão espalhando lixo).
+
+- [2026-12-20 11:47] Muse: niveis negativos simplificado (cartao 1 linha + exemplo, jogo so "NIVEL -X") + 6 barras novas geradas em codigo; commit 8396bbf3 na main, dispatch 1.17.145 teste pendente com o chefe/maskeko.
