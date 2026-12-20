@@ -15,3 +15,4 @@
 - [2026-12-18 22:33] Muse: Limpeza Supabase concluida: temp_sons antigo apagado (376 linhas, banco 458MB -> 17MB), funcao temporaria de limpeza removida, manifestos geral/teste HTTP 200 conferidos. 24 mapas duplicados antigos (274 MB) conferidos como seguros mas NAO apagados (exclusao bloqueada; fica para depois/clique do dono). Arquivos: nenhum do repo (banco/storage Supabase)
 
 - [2026-12-19 23:40] Muse: Minecraft opção níveis negativos (Parkour/Dropper, padrão desligado) commitada na main (eac21b79), histórico 1.17.141; dispatch do workflow de teste pendente com o parent. Testado em harness local.
+- [2026-12-20 04:25] Claude: Limpa o Mercado 2.0 (loja 110x56 m em 3D com ~45 mil produtos, sujeira em camadas com várias passadas, 3 opções novas) pronto no ramo mercado-v2 do livebox, NÃO publicado (aguardando ordem do dono). Arquivos: src/jogos/limpa-mercado/ (index.html, jogo.json, js/loja.js, img/opcoes/)
