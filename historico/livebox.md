@@ -20,3 +20,4 @@
 - [2026-12-20 14:30] Claude: Limpa o Mercado 1.17.144 no teste (LOD sem textura, limite de FPS, robô gigante no hortifruti, logo LiveBox nas placas, caminhão espalhando lixo).
 
 - [2026-12-20 11:47] Muse: niveis negativos simplificado (cartao 1 linha + exemplo, jogo so "NIVEL -X") + 6 barras novas geradas em codigo; commit 8396bbf3 na main, dispatch 1.17.145 teste pendente com o chefe/maskeko.
+- [2026-12-20 12:08] Muse: Overlays padronizados pra fonte 800x600 do LIVE Studio (palco preenche a largura, altura real; placar alto cabe sem cortar) — commit eb13cee3, 1.17.146 teste aguardando dispatch. Geral 1.17.130 intacto.
