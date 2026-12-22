@@ -27,3 +27,4 @@
 - [2026-12-20 23:19] Muse: repaginou a configuracao de gatilhos/presentes dos jogos no painel (cartao publico manda -> acontece no jogo, secoes Ajuda/Atrapalha, botoes rotulados, quantidade com -/+; bug ruim x mau corrigido). Commit 5bd183a na main do livebox, versao 1.17.156 teste pendente de dispatch. Geral 1.17.148 intacto.
 - [2026-12-21 02:14] Muse: registro de clique de afiliado corrigido no site (pagina de vendas e checkout chamam a rota de clique); 2 cliques de teste gravados 21/12 01:44 e deploy conferido.
 - [2026-12-21 10:40] Claude: novo jogo O que tem no Presente? (presente-camadas, vertical, so no teste) publicado na 1.17.157: camadas de papel de presente gigante, roleta de 9 ferramentas, 17 acoes. Docs em docs/JOGOS.md.
+- [2026-12-21 22:10] Claude: O que tem no Presente? ajustado na 1.17.161 (teste): presente visto de longe na paisagem, corte mais largo e troca de camada rapida.
