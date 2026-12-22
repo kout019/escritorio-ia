@@ -28,3 +28,4 @@
 - [2026-12-21 02:14] Muse: registro de clique de afiliado corrigido no site (pagina de vendas e checkout chamam a rota de clique); 2 cliques de teste gravados 21/12 01:44 e deploy conferido.
 - [2026-12-21 10:40] Claude: novo jogo O que tem no Presente? (presente-camadas, vertical, so no teste) publicado na 1.17.157: camadas de papel de presente gigante, roleta de 9 ferramentas, 17 acoes. Docs em docs/JOGOS.md.
 - [2026-12-21 22:10] Claude: O que tem no Presente? ajustado na 1.17.161 (teste): presente visto de longe na paisagem, corte mais largo e troca de camada rapida.
+- [2026-12-21 22:40] Claude: O que tem no Presente? na 1.17.162 (teste): presente gigante, ferramentas com corte proprio, acoes com destaque/particulas e cenario decorado.
