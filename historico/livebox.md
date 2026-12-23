@@ -34,3 +34,4 @@
 - [2026-12-23 02:00] Claude: 1.17.165 (teste): O que tem no Presente? com final animado, Pombo na Praça com modelos novos e final, 6 capas novas. Pacote com so ~0,2 MB livres: quem adicionar arquivo precisa tirar algo antes.
 - [2026-12-23 12:06] Claude: 1.17.166 (teste): capas de todos os jogos refeitas (960x540, cartao 16:9), 6 jogos 3D com imagem e final novos (src/lib/cinema.js e final-win.js), Monte Chiliad removido (nao recolocar). Pacote com ~1,2 MB livres.
 - [2026-12-23 12:45] Claude: 1.17.167 (teste): jogo novo Aviao de Papel (src/jogos/aviao-de-papel, so no teste). Usa sons das pastas de outros jogos: nao apagar.
+- [2026-12-23 15:01] Claude: 1.17.168 e 1.17.169 (teste): Aviao de Papel com ate 100 fases e sem roleta; jogo novo Corrida da Bomba (src/jogos/corrida-da-bomba, so no teste; usa sons de outros jogos). Pacote com ~0,65 MB livres.
