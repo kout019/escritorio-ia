@@ -36,3 +36,4 @@
 - [2026-12-23 12:45] Claude: 1.17.167 (teste): jogo novo Aviao de Papel (src/jogos/aviao-de-papel, so no teste). Usa sons das pastas de outros jogos: nao apagar.
 - [2026-12-23 15:01] Claude: 1.17.168 e 1.17.169 (teste): Aviao de Papel com ate 100 fases e sem roleta; jogo novo Corrida da Bomba (src/jogos/corrida-da-bomba, so no teste; usa sons de outros jogos). Pacote com ~0,65 MB livres.
 - [2026-12-23 15:27] Claude: 1.17.170 (teste): Corrida da Bomba com 35 obstaculos (js/obstaculos.js); fotos nos ajustes e escolha de fases na tela inicial (Corrida da Bomba e Aviao de Papel). Conferir o tamanho do pacote antes de adicionar arquivo.
+- [2026-12-23 16:01] Claude: 1.17.171 (teste): configuracao padrao dentro de todos os jogos (src/lib/config-jogo.js; ver docs/CRIAR-JOGO.md). Jogo novo usa ela, nao criar menu de ajustes proprio. Painel fica so com presentes e acoes. Pacote com ~0,45 MB livres.
