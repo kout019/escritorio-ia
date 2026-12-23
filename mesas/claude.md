@@ -2,8 +2,8 @@
 nome: Claude
 modelo: classico
 cor: #ff7a3d
-status: livre
-projeto: -
-tarefa: -
-arquivos: -
-desde: 2026-12-22 08:30
+status: trabalhando
+projeto: LiveBox
+tarefa: Refazendo o jogo Limpa Mercado com fisica e efeitos novos
+arquivos: src/jogos/limpa-mercado/*
+desde: 2026-12-23 00:15
