@@ -38,3 +38,4 @@
 - [2026-12-23 15:27] Claude: 1.17.170 (teste): Corrida da Bomba com 35 obstaculos (js/obstaculos.js); fotos nos ajustes e escolha de fases na tela inicial (Corrida da Bomba e Aviao de Papel). Conferir o tamanho do pacote antes de adicionar arquivo.
 - [2026-12-23 16:01] Claude: 1.17.171 (teste): configuracao padrao dentro de todos os jogos (src/lib/config-jogo.js; ver docs/CRIAR-JOGO.md). Jogo novo usa ela, nao criar menu de ajustes proprio. Painel fica so com presentes e acoes. Pacote com ~0,45 MB livres.
 - [2026-12-23 17:13] Claude: 1.17.172 (teste): capas em video nos cartoes (docs/CRIAR-JOGO.md), tela preta corrigida em 4 jogos, sons recomprimidos. Pacote com ~0,65 MB livres.
+- [2026-12-23 18:29] Claude: 1.17.173 (teste): Corrida da Bomba, camera so vira com o mouse (teclas so andam) e mouse mais firme. Proximo pedido do dono: mini video de novidades na tela de atualizacao (aguardando a voz).
