@@ -32,3 +32,4 @@
 - [2026-12-22 08:30] Claude: O que tem no Presente? na 1.17.163 (teste): presente gigante, andar em volta, folhas de papel caindo, modelos 3D (duende/boneco/treno) no cenario.
 - [2026-12-23 00:52] Claude: Limpa o Mercado refeito (v3) na 1.17.164 (teste): fisica Jolt, caminhos Recast, efeitos Effekseer, modelos e texturas novos. Bibliotecas em src/lib/jolt, recast e effekseer servem para outros jogos. Pacote com ~0,9 MB livres. Docs em docs/JOGOS.md.
 - [2026-12-23 02:00] Claude: 1.17.165 (teste): O que tem no Presente? com final animado, Pombo na Praça com modelos novos e final, 6 capas novas. Pacote com so ~0,2 MB livres: quem adicionar arquivo precisa tirar algo antes.
+- [2026-12-23 12:06] Claude: 1.17.166 (teste): capas de todos os jogos refeitas (960x540, cartao 16:9), 6 jogos 3D com imagem e final novos (src/lib/cinema.js e final-win.js), Monte Chiliad removido (nao recolocar). Pacote com ~1,2 MB livres.
