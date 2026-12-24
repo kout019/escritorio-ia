@@ -50,3 +50,4 @@
 - [2026-12-24 10:40] Claude: 1.17.183 (teste): pacote em 35 MB; publicador junta arquivos repetidos (docs/PUBLICAR.md). Proxima versao 1.17.184.
 - [2026-12-24 12:55] Claude: 1.17.184 (teste): jogos novos Rato no Queijo e Estoura a Melancia (docs/JOGOS.md). Proxima versao 1.17.185.
 - [2026-12-24 13:20] Claude: 1.17.185 (teste): Rato no Queijo com pulo carregado, camera so no mouse e cookie que quebra. Proxima versao 1.17.186.
+- [2026-12-24 13:50] Claude: 1.17.186 (teste): Rato no Queijo com pulo baixo no clique. Proxima versao 1.17.187.
