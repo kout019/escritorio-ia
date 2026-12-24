@@ -48,3 +48,4 @@
 - [2026-12-24 09:35] Claude: 1.17.181 (teste): Tira Cravos com escolha do rosto na entrada. Proxima versao 1.17.182.
 - [2026-12-24 09:50] Claude: 1.17.182 (teste): pacote 6,4 MB menor e limpeza de versoes antigas (docs/PUBLICAR.md). Proxima versao 1.17.183.
 - [2026-12-24 10:40] Claude: 1.17.183 (teste): pacote em 35 MB; publicador junta arquivos repetidos (docs/PUBLICAR.md). Proxima versao 1.17.184.
+- [2026-12-24 12:55] Claude: 1.17.184 (teste): jogos novos Rato no Queijo e Estoura a Melancia (docs/JOGOS.md). Proxima versao 1.17.185.
