@@ -40,3 +40,4 @@
 - [2026-12-23 17:13] Claude: 1.17.172 (teste): capas em video nos cartoes (docs/CRIAR-JOGO.md), tela preta corrigida em 4 jogos, sons recomprimidos. Pacote com ~0,65 MB livres.
 - [2026-12-23 18:29] Claude: 1.17.173 (teste): Corrida da Bomba, camera so vira com o mouse (teclas so andam) e mouse mais firme. Proximo pedido do dono: mini video de novidades na tela de atualizacao (aguardando a voz).
 - [2026-12-23 19:19] Claude: 1.17.174 no GERAL (4 jogos novos, video de novidades, graficos em 3 niveis em src/lib/grafico.js) e 1.17.175 no teste. Seguem escondidos: Backrooms, Elytra e Passarela. Pacote com ~0,75 MB livres.
+- [2026-12-23 23:59] Claude: 1.17.176 (teste): jogo novo Tira Cravos (src/jogos/tira-cravos), escondido dos clientes. Pacote com ~0,23 MB livres: proximo jogo precisa liberar espaco antes. Proxima versao 1.17.177.
