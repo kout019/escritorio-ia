@@ -41,3 +41,4 @@
 - [2026-12-23 18:29] Claude: 1.17.173 (teste): Corrida da Bomba, camera so vira com o mouse (teclas so andam) e mouse mais firme. Proximo pedido do dono: mini video de novidades na tela de atualizacao (aguardando a voz).
 - [2026-12-23 19:19] Claude: 1.17.174 no GERAL (4 jogos novos, video de novidades, graficos em 3 niveis em src/lib/grafico.js) e 1.17.175 no teste. Seguem escondidos: Backrooms, Elytra e Passarela. Pacote com ~0,75 MB livres.
 - [2026-12-23 23:59] Claude: 1.17.176 (teste): jogo novo Tira Cravos (src/jogos/tira-cravos), escondido dos clientes. Pacote com ~0,23 MB livres: proximo jogo precisa liberar espaco antes. Proxima versao 1.17.177.
+- [2026-12-24 01:29] Claude: 1.17.177 (teste): Passarela de Skins refeita no Roblox (roblox/passarela/, LEIA-ME com fases e acoes) e presentes novos na ponte. Lugar salvo no Roblox, falta publicar la. Proxima versao 1.17.178.
