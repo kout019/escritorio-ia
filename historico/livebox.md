@@ -52,3 +52,4 @@
 - [2026-12-24 13:20] Claude: 1.17.185 (teste): Rato no Queijo com pulo carregado, camera so no mouse e cookie que quebra. Proxima versao 1.17.186.
 - [2026-12-24 13:50] Claude: 1.17.186 (teste): Rato no Queijo com pulo baixo no clique. Proxima versao 1.17.187.
 - [2026-12-24 15:00] Claude: 1.17.187 (teste): video de novidades (3 jogos novos e afiliados). Proxima versao 1.17.188.
+- [2026-12-24 15:55] Claude: 1.17.188 no GERAL (Rato no Queijo, Estoura a Melancia, Tira Cravos e video de novidades) e 1.17.189 no teste. Proxima versao 1.17.190.
