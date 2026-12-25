@@ -57,3 +57,4 @@
 - [2026-12-24 18:45] Claude: site com video novo pronto em site/publicado (falta enviar ao Cloudflare, junto com o proximo geral).
 - [2026-12-25 16:10] Claude: 1.17.192 (teste): mapa novo Dropper Mundos no Minecraft (100 fases, 20 mundos). Proxima versao 1.17.193.
 - [2026-12-25 16:25] Claude: 1.17.193 (teste): capa em video no Dropper Mundos. Proxima versao 1.17.194.
+- [2026-12-25 17:45] Claude: 1.17.194 (teste): capas em video nos mapas do Minecraft. Proxima versao 1.17.195.
