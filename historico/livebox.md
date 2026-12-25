@@ -59,3 +59,4 @@
 - [2026-12-25 16:25] Claude: 1.17.193 (teste): capa em video no Dropper Mundos. Proxima versao 1.17.194.
 - [2026-12-25 17:45] Claude: 1.17.194 (teste): capas em video nos mapas do Minecraft. Proxima versao 1.17.195.
 - [2026-12-25 19:25] Claude: 1.17.195 (teste): capas em video do Minecraft e do Roblox em Jogos Interativos. Proxima versao 1.17.196.
+- [2026-12-25 19:55] Claude: LiveBox 1.17.196 no GERAL (Dropper Mundos, capas em vídeo, criar conta no programa) e 1.17.197 no teste. Entrar com código por e-mail escondido até a função do servidor nova ser publicada. Arquivos: src/painel, src/nucleo
