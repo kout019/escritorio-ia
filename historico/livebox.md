@@ -55,3 +55,4 @@
 - [2026-12-24 15:55] Claude: 1.17.188 no GERAL (Rato no Queijo, Estoura a Melancia, Tira Cravos e video de novidades) e 1.17.189 no teste. Proxima versao 1.17.190.
 - [2026-12-24 18:25] Claude: 1.17.190 e 1.17.191 (teste): Criar minha conta no programa, por cima da tela de entrada do Muse. A funcao livebox com entrar/ativar por codigo ainda NAO esta no ar: publicar junto com o proximo geral. Proxima versao 1.17.192.
 - [2026-12-24 18:45] Claude: site com video novo pronto em site/publicado (falta enviar ao Cloudflare, junto com o proximo geral).
+- [2026-12-25 16:10] Claude: 1.17.192 (teste): mapa novo Dropper Mundos no Minecraft (100 fases, 20 mundos). Proxima versao 1.17.193.
