@@ -61,3 +61,4 @@
 - [2026-12-25 19:25] Claude: 1.17.195 (teste): capas em video do Minecraft e do Roblox em Jogos Interativos. Proxima versao 1.17.196.
 - [2026-12-25 19:55] Claude: LiveBox 1.17.196 no GERAL (Dropper Mundos, capas em vídeo, criar conta no programa) e 1.17.197 no teste. Entrar com código por e-mail escondido até a função do servidor nova ser publicada. Arquivos: src/painel, src/nucleo
 - [2026-12-25 22:05] Claude: jogo novo Shhh! Ele Ouve publicado só no teste 1.17.198. Arquivos: src/jogos/shhh-ele-ouve
+- [2026-12-25 23:35] Claude: Shhh! Ele Ouve v2 no teste 1.17.199. Arquivos: src/jogos/shhh-ele-ouve, src/painel/js/paginas/jogos.js, src/nucleo/servidor.js
