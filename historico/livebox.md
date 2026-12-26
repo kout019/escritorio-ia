@@ -62,3 +62,4 @@
 - [2026-12-25 19:55] Claude: LiveBox 1.17.196 no GERAL (Dropper Mundos, capas em vídeo, criar conta no programa) e 1.17.197 no teste. Entrar com código por e-mail escondido até a função do servidor nova ser publicada. Arquivos: src/painel, src/nucleo
 - [2026-12-25 22:05] Claude: jogo novo Shhh! Ele Ouve publicado só no teste 1.17.198. Arquivos: src/jogos/shhh-ele-ouve
 - [2026-12-25 23:35] Claude: Shhh! Ele Ouve v2 no teste 1.17.199. Arquivos: src/jogos/shhh-ele-ouve, src/painel/js/paginas/jogos.js, src/nucleo/servidor.js
+- [2026-12-25 23:59] Claude: 1.17.200 (teste): página Tutoriais e limite da corrida na parede no Shhh! Ele Ouve. Arquivos: src/painel/js/paginas/tutoriais.js, src/painel/js/tutoriais-lista.js, src/jogos/shhh-ele-ouve/js
