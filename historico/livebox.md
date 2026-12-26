@@ -63,3 +63,4 @@
 - [2026-12-25 22:05] Claude: jogo novo Shhh! Ele Ouve publicado só no teste 1.17.198. Arquivos: src/jogos/shhh-ele-ouve
 - [2026-12-25 23:35] Claude: Shhh! Ele Ouve v2 no teste 1.17.199. Arquivos: src/jogos/shhh-ele-ouve, src/painel/js/paginas/jogos.js, src/nucleo/servidor.js
 - [2026-12-25 23:59] Claude: 1.17.200 (teste): página Tutoriais e limite da corrida na parede no Shhh! Ele Ouve. Arquivos: src/painel/js/paginas/tutoriais.js, src/painel/js/tutoriais-lista.js, src/jogos/shhh-ele-ouve/js
+- [2026-12-26 02:14] Claude: 1.17.202 (teste): Dropper Maravilhas, Dropper Aventuras e Parkour Mundos; mapas encolhidos baixados da nuvem. Arquivos: src/nucleo/minecraft.js, src/painel/js/paginas/minecraft.js, ferramentas/minecraft
